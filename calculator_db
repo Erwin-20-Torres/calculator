@@ -1,0 +1,5 @@
+CREATE TABLE calculations (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    expression VARCHAR(255) NOT NULL,
+    result VARCHAR(50) NOT NULL
+);
